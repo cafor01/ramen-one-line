@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "Steep 5g kombu in 500ml 60C water 20m, remove before boiling, "
-    "add 15g bonito 2m (8x umami), strain over 25ml soy and 10ml lard, "
-    "add 120g thin ramen boiled 90s, 6m egg, seared pork, nori, scallions."
+    "Steep 5g kombu 20m in 500ml 60C water, pull, steep 15g bonito 2m off-heat; "
+    "strain to bowl: 25ml soy, 10ml mirin, 10g lard; "
+    "add 120g ramen boiled 90s alone, cold 6m iced egg, seared pork belly, nori."
 )
 
 
